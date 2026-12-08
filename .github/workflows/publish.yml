@@ -41,23 +41,30 @@ jobs:
           name: dist
           path: dist
 
-  # The texts talk with children about brains, autism and ADHD. Nothing is
-  # published before professionals and patient organisations have reviewed
-  # every one of them (review.json): no PyPI, no release – so no store.
+  # The texts talk with children about brains, autism and ADHD. A stable
+  # release needs every one of them reviewed by professionals and patient
+  # organisations (review.json). Until then only alphas go out (v0.1.0a1),
+  # marked as not reviewed in the README, the control panel and the store.
   reviewed:
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Every text reviewed
+      - name: Every text reviewed, or an alpha
+        env:
+          TAG: ${{ github.ref_name }}
         run: |
           python3 - <<'EOF'
-          import json, sys
+          import json, os, re, sys
           review = json.load(open("review.json", encoding="utf-8"))
           left = [f"{lang}/{name}" for lang, files in review.items() if not lang.startswith("_")
                   for name, state in files.items() if not state["reviewed"]]
-          if left:
-              sys.exit(f"{len(left)} texts are not reviewed yet, e.g. {left[:5]}")
+          if not left:
+              print("every text is reviewed")
+          elif re.search(r"a[0-9]+$", os.environ["TAG"]):
+              print(f"::warning::{len(left)} texts are not reviewed yet – an alpha only, marked as not reviewed")
+          else:
+              sys.exit(f"{len(left)} texts are not reviewed yet, e.g. {left[:5]} – only an alpha can go out")
           EOF
 
   publish:

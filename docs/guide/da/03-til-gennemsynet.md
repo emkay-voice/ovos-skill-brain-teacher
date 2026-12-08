@@ -1,6 +1,6 @@
 # Til jer, der gennemser teksterne
 
-Tak, fordi I vil læse med. Hjernelæreren kommer ikke ud til nogen, før fagfolk og patientforeninger har læst teksterne igennem.
+Tak, fordi I vil læse med. Hjernelæreren er kun ude som en alpha, mærket som ikke gennemset, indtil fagfolk og patientforeninger har læst teksterne igennem.
 
 ## Hvad vi gerne vil have jer til at se efter
 
@@ -17,7 +17,7 @@ Tak, fordi I vil læse med. Hjernelæreren kommer ikke ud til nogen, før fagfol
 - *Gennemsynsarket* har én linje pr. tekst med en tom kolonne til bemærkninger. Skriv direkte i PDF'en, i et regneark eller i en mail – det, der passer jer bedst.
 - Vil I hellere høre end læse, kan læreren prøves på en Emkay. Teksterne står også i `locale/da-DK/`, og `python tools/transcript.py da-DK søvn …` skriver en hel samtale ud.
 
-Når en tekst er gennemset, får den jeres navn eller forening og datoen i `review.json`. Først når alle tekster er gennemset, kan læreren udgives.
+Når en tekst er gennemset, får den jeres navn eller forening og datoen i `review.json`. Indtil alle tekster er gennemset, udgives læreren kun som alpha, mærket som ikke gennemset. Først derefter kommer en rigtig udgave.
 
 ## Andre sprog
 

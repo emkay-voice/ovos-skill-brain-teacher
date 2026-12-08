@@ -1,7 +1,8 @@
 # The Brain Teacher – a guide
 
 For parents, pedagogues, teachers – and for the professionals and patient
-organisations who review the texts before the teacher is released.
+organisations who review the texts. Until they have, the teacher is out only
+as an alpha, marked as not reviewed.
 
 - **Dansk:** [vejledningen](da/README.md) · [PDF](da/hjernelaereren-vejledning.pdf)
 - **English:** [the guide](en/README.md) · [PDF](en/brain-teacher-guide.pdf)

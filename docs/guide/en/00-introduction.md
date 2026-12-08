@@ -20,7 +20,7 @@ Most of this guide is **made from the teacher itself** by `tools/make_guide.py`:
 - **No diagnosis and no test.** It cannot answer "do I have ADHD?". It tells how an assessment goes, and where to go.
 - **No advice on medicine.** Questions about medicine are referred to the doctor.
 - **Not a replacement** for psychoeducation by professionals, for a doctor or for an assessment. It can repeat and explain at home, at the child's pace.
-- **Not reviewed yet.** Every text is marked as not reviewed by professionals, and the screen says so at every talk. The teacher stays out of Emkay's store and is not released until they are reviewed.
+- **Not reviewed yet.** Every text is marked as not reviewed by professionals, and the screen says so at every talk. Until they are, the teacher is out only as an alpha, marked as not reviewed in Emkay's store and the control panel: try it together with the child, and listen along.
 
 ## How this guide is built
 

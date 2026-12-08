@@ -20,7 +20,7 @@ Det meste af vejledningen er **lavet ud fra læreren selv** af `tools/make_guide
 - **Ingen diagnose og ingen test.** Den kan ikke svare på »har jeg ADHD?«. Den fortæller, hvordan en udredning foregår, og hvor man går hen.
 - **Ingen medicinråd.** Spørgsmål om medicin henvises til lægen.
 - **Ikke en erstatning** for psykoedukation hos fagfolk, for en læge eller for en udredning. Den kan gentage og forklare derhjemme, i barnets tempo.
-- **Ikke gennemset endnu.** Alle tekster er markeret som ikke gennemset af fagfolk, og det står på skærmen ved hver samtale. Læreren kommer ikke i Emkays butik og bliver ikke udgivet, før de er gennemset.
+- **Ikke gennemset endnu.** Alle tekster er markeret som ikke gennemset af fagfolk, og det står på skærmen ved hver samtale. Indtil de er, er læreren kun ude som alpha, mærket som ikke gennemset i Emkays butik og i kontrolpanelet: prøv den sammen med barnet, og lyt med.
 
 ## Sådan er vejledningen bygget
 

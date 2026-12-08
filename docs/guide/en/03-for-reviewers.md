@@ -1,6 +1,6 @@
 # For those who review the texts
 
-Thank you for reading along. The Brain Teacher reaches nobody until professionals and patient organisations have read the texts through.
+Thank you for reading along. The Brain Teacher is out only as an alpha, marked as not reviewed, until professionals and patient organisations have read the texts through.
 
 ## What we would like you to look for
 
@@ -17,7 +17,7 @@ Thank you for reading along. The Brain Teacher reaches nobody until professional
 - The *review sheet* has one line per text with an empty column for comments. Write in the PDF, in a spreadsheet or in an email – whatever suits you.
 - If you would rather listen than read, the teacher can be tried on an Emkay. The texts are also in `locale/en-US/`, and `python tools/transcript.py en-US sleep …` prints a whole talk.
 
-When a text is reviewed, it gets your name or organisation and the date in `review.json`. Only when every text is reviewed can the teacher be released.
+When a text is reviewed, it gets your name or organisation and the date in `review.json`. Until every text is reviewed, the teacher is released only as an alpha, marked as not reviewed. Only then does a proper release follow.
 
 ## Other languages
 

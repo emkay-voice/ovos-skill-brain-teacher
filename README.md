@@ -1,11 +1,10 @@
 # <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Brain teacher
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
-> **Not reviewed** – none of the texts have been read through by
-> professionals or patient organisations yet. Until they have, this teacher is
-> for trying out only, and it doesn't go in the Emkay store. See
+> **Alpha, not reviewed** – none of the texts have been read through by
+> professionals or patient organisations yet, and twelve of the fourteen
+> languages are machine translated. It is out as an alpha, marked as not
+> reviewed here, in the control panel and in the Emkay store: try it together
+> with the child, and read [the guide](docs/guide/README.md) first. See
 > [Review](#review).
 
 *Me and my brain*, by voice. For every child (about 6–12 years): what the
@@ -99,9 +98,10 @@ come with each language's review.
 
 Every text is in [review.json](review.json), marked as not reviewed, and the
 screen says so on every talk. A text counts as reviewed when it has a reviewer
-and a date. Releases are blocked until every text in every language is
-reviewed – the workflow's `reviewed` job – so the skill reaches neither PyPI
-nor the Emkay store before that. I'd like professionals and the patient
+and a date. Until every text in every language is reviewed, only alphas go
+out (v0.1.0a1, …) – the workflow's `reviewed` job refuses anything else – and
+the README, the control panel and the Emkay store say it isn't reviewed. I'd
+like professionals and the patient
 organisations (ADHD-foreningen, the autism associations) to read them through.
 
 `python tools/transcript.py da-DK søvn "Sofie" "8 år" "den første" …` prints
@@ -131,8 +131,8 @@ and English is written alongside it; the other twelve are machine translated
 and, like everything else here, not reviewed. They still rest on the Danish
 sources and say so ("the Danish health authority"), and the Danish patient
 organisations keep their Danish names. Each language gets its own country's
-sources and organisations when it is reviewed – until then the review gate
-keeps them out of releases. Corrections go through OVOS Localize like every
+sources and organisations when it is reviewed – until then they go out only
+in the alpha, marked as not reviewed. Corrections go through OVOS Localize like every
 other skill.
 
 ## Category
