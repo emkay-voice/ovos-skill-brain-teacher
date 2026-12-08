@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Brain Teacher",
+ "description": "Me and my brain: what the brain does, sleep, breaks, feelings, and how all brains are different. Autism and ADHD at a child's level, and a short part for parents. Built on official Danish sources. No diagnoses, no tests. The texts haven't been reviewed by professionals yet.",
+ "examples": [
+  "Teach me about my brain",
+  "Tell me about sleep",
+  "Let's talk about feelings",
+  "Tell me about ADHD",
+  "Tell me about autism and ADHD as a parent",
+  "It's Sofie's turn"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Hjernelærer",
+ "description": "Mig og min hjerne: hvad hjernen gør, søvn, pauser, følelser, og at alle hjerner er forskellige. Autisme og ADHD i børnehøjde, og en kort del for forældre. Bygger på Sundhedsstyrelsen og sundhed.dk. Ingen diagnoser, ingen test. Teksterne er ikke gennemset af fagfolk endnu.",
+ "examples": [
+  "Lær mig om min hjerne",
+  "Fortæl mig om søvn",
+  "Lad os tale om følelser",
+  "Fortæl mig om ADHD",
+  "Fortæl mig om autisme og ADHD som forælder",
+  "Det er Sofies tur"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

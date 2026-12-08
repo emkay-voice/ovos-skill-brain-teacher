@@ -1,0 +1,386 @@
+{
+ "_about": "Where every text the brain teacher says about health comes from. 'texts' maps a dialog (the same in every language) to its sources; 'checked' is the day the source was last read through. Texts not listed are the talk's own words (greetings, 'here comes the next question') and say nothing about health.",
+ "sources": {
+  "sundhed_brain": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Hjernen og nervesystemet (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/hjerne-og-nerver/om-hjerne-og-nerver/hjernen-og-nervesystemet/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_brain_normal": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Hjerne, normal (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/hjerne-og-nerver/illustrationer/tegning/hjerne-normal/",
+   "checked": "2026-12-08"
+  },
+  "sst_sleep": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Anbefalinger for søvnlængde – til alle aldersgrupper (2024)",
+   "url": "https://www.sst.dk/-/media/Udgivelser/2024/Soevn/Anbefalinger-for-soevnlaengde.ashx",
+   "checked": "2026-12-08"
+  },
+  "sst_screen": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Brug af skærm – anbefalinger til børn, unge og voksne",
+   "url": "https://www.sst.dk/-/media/Borger/S%C3%B8vn/SKAERM_SST_ANBEFALINGER.ashx",
+   "checked": "2026-12-08"
+  },
+  "sst_activity": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "Anbefalinger for fysisk aktivitet og stillesiddende tid – børn og unge (5–17 år), 2023",
+   "url": "https://www.sst.dk/-/media/Fysisk-aktivitet/OP-FA-5-til-17.ashx",
+   "checked": "2026-12-08"
+  },
+  "sundhed_anxiety": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Angst hos børn (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/oevrige-sygdomme/angstlidelser-hos-boern/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_anger": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Sådan håndterer du vrede over for et barn (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/overgreb-og-omsorgssvigt-mod-boern/naar-vrede-tager-overhaand/",
+   "checked": "2026-12-08"
+  },
+  "abc": {
+   "name": {
+    "da-DK": "ABC for mental sundhed",
+    "en-US": "ABC for mental health (Denmark)"
+   },
+   "title": "ABC for mental sundhed – Statens Institut for Folkesundhed, SDU",
+   "url": "https://www.abcmentalsundhed.dk/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_autism": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Autismespektrumforstyrrelser hos børn og unge (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/udviklingsforstyrrelser/autismespektrumforstyrrelser/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_autism_adults": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Autisme hos voksne – oversigt (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/autisme/autisme-hos-voksne-oversigt/",
+   "checked": "2026-12-08"
+  },
+  "sst_nkr_autism": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "National klinisk retningslinje for behandling af autismespektrumforstyrrelser hos børn og unge (2021), quick guide",
+   "url": "https://sst.dk/-/media/Udgivelser/2021/NKRautismespektrumforstyrrelserBornUnge/Quick-guide-NKR-autisme.ashx",
+   "checked": "2026-12-08"
+  },
+  "sundhed_adhd": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "ADHD, oversigt (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-oversigt/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_adhd_treatment": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "ADHD, behandling (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-behandling/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_adhd_help": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "ADHD, hvornår bør man søge hjælp (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-hvornaar-boer-man-soege-hjaelp/",
+   "checked": "2026-12-08"
+  },
+  "sst_nkr_adhd": {
+   "name": {
+    "da-DK": "Sundhedsstyrelsen",
+    "en-US": "the Danish Health Authority"
+   },
+   "title": "National klinisk retningslinje for udredning og behandling af ADHD hos børn og unge (2021), quick guide",
+   "url": "https://sst.dk/-/media/Udgivelser/2021/NKR-ADHD-boern-og-unge/Quick-Guide-NKR-udredning-og-behandling-af-ADHD-hos-boern-og-unge.ashx",
+   "checked": "2026-12-08"
+  },
+  "dmpg_adhd_children": {
+   "name": {
+    "da-DK": "Klinisk retningslinje (DMPG ADHD)",
+    "en-US": "Danish clinical guideline (DMPG ADHD)"
+   },
+   "title": "Non-farmakologisk behandling til ADHD hos børn og unge, version 1.0 (DMPG ADHD, nov. 2026), på sundhed.dk",
+   "url": "https://www.sundhed.dk/sundhedsfaglig/kvalitet/kliniske-retningslinjer/selskaber/dmpg-adhd/non-farmakologisk-behandling-til-adhd-hos-boern-og-unge/",
+   "checked": "2026-12-08"
+  }
+ },
+ "texts": {
+  "talk_brain_1": [
+   "sundhed_brain"
+  ],
+  "talk_brain_2": [
+   "sundhed_brain"
+  ],
+  "talk_brain_3": [
+   "sundhed_brain"
+  ],
+  "talk_brain_4": [
+   "sundhed_brain_normal"
+  ],
+  "close_brain_1": [
+   "sst_sleep",
+   "sst_activity"
+  ],
+  "step_why_heart_asleep": [
+   "sundhed_brain_normal"
+  ],
+  "step_why_memories_feelings": [
+   "sundhed_brain"
+  ],
+  "talk_sleep_1": [
+   "sst_sleep"
+  ],
+  "talk_sleep_2": [
+   "sst_sleep"
+  ],
+  "talk_sleep_3": [
+   "sst_sleep"
+  ],
+  "talk_sleep_4": [
+   "sst_sleep",
+   "sst_screen"
+  ],
+  "close_sleep_1": [
+   "sst_sleep"
+  ],
+  "step_why_how_long": [
+   "sst_sleep"
+  ],
+  "step_why_screen_bed": [
+   "sst_screen"
+  ],
+  "step_why_same_time": [
+   "sst_sleep"
+  ],
+  "talk_breaks_1": [
+   "sst_activity"
+  ],
+  "talk_breaks_2": [
+   "sst_activity"
+  ],
+  "talk_breaks_3": [
+   "sst_activity"
+  ],
+  "talk_breaks_4": [
+   "sst_activity"
+  ],
+  "close_breaks_1": [
+   "sst_activity"
+  ],
+  "step_why_move_daily": [
+   "sst_activity"
+  ],
+  "step_why_long_sitting": [
+   "sst_activity"
+  ],
+  "talk_feelings_1": [
+   "sundhed_anxiety"
+  ],
+  "talk_feelings_2": [
+   "sundhed_anxiety"
+  ],
+  "talk_feelings_3": [
+   "sundhed_anxiety"
+  ],
+  "talk_feelings_4": [
+   "sundhed_anger"
+  ],
+  "talk_feelings_5": [
+   "abc"
+  ],
+  "close_feelings_1": [
+   "sundhed_anxiety"
+  ],
+  "step_why_scared_ok": [
+   "sundhed_anxiety"
+  ],
+  "step_why_big_anger": [
+   "sundhed_anger"
+  ],
+  "talk_different_1": [
+   "sundhed_autism",
+   "sundhed_autism_adults"
+  ],
+  "talk_different_2": [
+   "sundhed_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "talk_different_3": [
+   "sundhed_adhd",
+   "sundhed_autism"
+  ],
+  "talk_different_4": [
+   "sundhed_autism",
+   "sundhed_adhd"
+  ],
+  "close_different_1": [
+   "sundhed_adhd_treatment"
+  ],
+  "step_why_drawing_maths": [
+   "sundhed_autism"
+  ],
+  "talk_autism_1": [
+   "sundhed_autism"
+  ],
+  "talk_autism_2": [
+   "sundhed_autism",
+   "sundhed_autism_adults"
+  ],
+  "talk_autism_3": [
+   "sundhed_autism"
+  ],
+  "talk_autism_4": [
+   "sundhed_autism"
+  ],
+  "talk_autism_5": [
+   "sundhed_autism"
+  ],
+  "close_autism_1": [
+   "sundhed_autism",
+   "sst_nkr_autism"
+  ],
+  "step_why_noise_ears": [
+   "sundhed_autism"
+  ],
+  "step_why_plan_change": [
+   "sundhed_autism"
+  ],
+  "talk_adhd_1": [
+   "sundhed_adhd"
+  ],
+  "talk_adhd_2": [
+   "sundhed_adhd"
+  ],
+  "talk_adhd_3": [
+   "sundhed_adhd"
+  ],
+  "talk_adhd_4": [
+   "sundhed_adhd"
+  ],
+  "talk_adhd_5": [
+   "sundhed_adhd_treatment"
+  ],
+  "close_adhd_1": [
+   "sundhed_adhd_treatment"
+  ],
+  "step_why_sit_still": [
+   "sundhed_adhd"
+  ],
+  "step_why_homework": [
+   "sundhed_adhd_treatment"
+  ],
+  "talk_helps_1": [
+   "sundhed_adhd_treatment",
+   "sundhed_autism"
+  ],
+  "talk_helps_2": [
+   "sundhed_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "talk_helps_3": [
+   "sundhed_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "talk_helps_4": [
+   "sundhed_adhd_help",
+   "sundhed_autism"
+  ],
+  "close_helps_1": [
+   "sundhed_adhd_help"
+  ],
+  "step_why_whose_fault": [
+   "sundhed_adhd",
+   "sundhed_autism"
+  ],
+  "step_why_who_to_tell": [
+   "sundhed_adhd_help",
+   "sundhed_autism"
+  ],
+  "diagnosis_1": [
+   "sundhed_adhd_help"
+  ],
+  "diagnosis_2": [
+   "sundhed_adhd_help",
+   "sundhed_autism"
+  ],
+  "diagnosis_3": [
+   "sundhed_adhd_help",
+   "sundhed_autism"
+  ],
+  "diagnosis_4": [
+   "sundhed_adhd_help",
+   "sundhed_autism_adults"
+  ],
+  "parents_1": [
+   "sundhed_adhd",
+   "sundhed_autism"
+  ],
+  "parents_2": [
+   "sundhed_adhd_help",
+   "sundhed_autism"
+  ],
+  "parents_3": [
+   "sundhed_adhd_treatment",
+   "sundhed_autism"
+  ],
+  "parents_4": [
+   "dmpg_adhd_children",
+   "sst_nkr_autism"
+  ],
+  "parents_5": [
+   "sundhed_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "parents_6": [
+   "sst_nkr_adhd",
+   "sst_nkr_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "parents_7": [
+   "sundhed_autism",
+   "sundhed_adhd_help"
+  ]
+ }
+}

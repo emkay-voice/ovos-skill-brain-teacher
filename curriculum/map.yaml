@@ -1,0 +1,21 @@
+# The brain teacher for children (about 6–12 years). Our own order, built on
+# official Danish sources (sources.json) – not a school curriculum. The goals
+# are talked about, never tested. Only the "Me and my brain" topics are ever
+# kept as talked about; the diagnosis part is kept nowhere.
+g1:
+  - goal: brain
+    practise: [brain/level_1]
+  - goal: sleep
+    practise: [sleep/level_1]
+  - goal: breaks
+    practise: [breaks/level_1]
+  - goal: feelings
+    practise: [feelings/level_1]
+  - goal: different
+    practise: [different/level_1]
+  - goal: autism
+    practise: [autism/level_1]
+  - goal: adhd
+    practise: [adhd/level_1]
+  - goal: helps
+    practise: [helps/level_1]

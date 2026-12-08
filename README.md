@@ -1,0 +1,123 @@
+# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Brain teacher
+
+> **Concept** – an idea being tried out: built, but not yet used day to day.
+> It may change a lot, or be dropped. Not in the Emkay store yet.
+
+> **Not reviewed** – none of the texts have been read through by
+> professionals or patient organisations yet. Until they have, this teacher is
+> for trying out only, and it doesn't go in the Emkay store. See
+> [Review](#review).
+
+*Me and my brain*, by voice. For every child (about 6–12 years): what the
+brain does, sleep, breaks and moving, feelings, and that all brains are
+different. Then *when the brain works a little differently*: autism and ADHD
+at a child's level, strengths, what helps, and a grown-up you feel safe with.
+And a short part for parents. Short, calm talks with small *what do you
+think?* questions – nobody is ever wrong. Made for
+[Emkay](https://github.com/emkay-voice/emkay), works on any
+[OpenVoiceOS](https://openvoiceos.org).
+
+It is about **all brains**, not only diagnoses, so a child using it isn't
+labelled by it – and it makes sense for siblings and classmates too. It is
+not brain training and has nothing to do with IQ.
+
+It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
+the shared library behind Emkay's teachers, as a partner to the body teacher.
+
+[![Build](https://github.com/emkay-voice/ovos-skill-brain-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-brain-teacher/actions/workflows/publish.yml)
+
+## Examples
+
+- "Teach me about my brain" – the first *Me and my brain* topic not talked about yet
+- "Tell me about sleep", "let's talk about feelings", "tell me about ADHD", "tell me about autism"
+- "Lær mig om min hjerne", "fortæl mig om søvn", "fortæl mig om ADHD"
+- "Tell me about autism and ADHD as a parent" – the part for parents
+- "Do I have ADHD?" – how an assessment goes and where to ask; never an answer
+- "Which topics have we talked about in the brain teacher?"
+- "It's Sofie's turn"
+- During a talk: "hint", "say it again", "I don't know", "I need a break", "stop"
+
+## The topics
+
+| Part | Topic | What it says |
+|---|---|---|
+| Me and my brain | What the brain does | The body's control centre; sensing, thinking, moving; memories and feelings; breathing and heartbeat by itself |
+| | Sleep | Rest for body and brain; 9–11 hours for 6–13-year-olds; regular times, no screen before bed |
+| | Breaks and moving | Switch between sitting and moving; at least an hour a day; still breaks matter too |
+| | Feelings | All feelings belong; you feel them in the body; fear is a warning; breathe and don't be alone with it |
+| | All brains are different | Good at some things, harder with others; not your fault, not ill or wrong |
+| When the brain works a little differently | Autism | Born with it; very different people; strong interests; senses; predictable days help |
+| | ADHD | Born with it, runs in families; attention, sitting still, waiting; not naughtiness; structure, small pieces, breaks |
+| | What helps | Strengths; a plan with pictures; breaks and quiet places; tell a grown-up you feel safe with |
+| For parents | | What the diagnoses are; where to ask (school, PPR, your doctor); psychoeducation and parent training; structure; myths about diet; patient organisations |
+
+## The limits
+
+- **No diagnoses and no tests.** The questions are about brains in general
+  and about other children ("a girl in the class covers her ears") – never
+  about the child's own brain. A test checks it. "Do I have ADHD?" gets how an
+  assessment goes and where to ask – school, PPR, your own doctor, and that
+  only a specialist makes the diagnosis.
+- **No advice on medicine** – only "ask the doctor". No cures.
+- **A diagnosis is never stored.** Only *topic talked about* is kept, and only
+  for the five *Me and my brain* topics. That autism, ADHD or *what helps*
+  was talked about is kept nowhere – not in the learner, the control panel,
+  the staff room, a PDF or a sync. A test checks it.
+- **Respectful language**, about both strengths and difficulties. Talking to a
+  child, mum and dad are named only "if you feel safe with them".
+- **When a child tells something serious**, teacher-core's shared safety layer
+  takes over ([docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md)):
+  calm and kind, a grown-up, the helpline, and the talk stops – not counted,
+  nothing kept.
+
+## Sources
+
+Every text that says something about health names its source in
+[sources.json](sources.json), with the day it was last checked: the Danish
+Health Authority's (Sundhedsstyrelsen) national clinical guidelines and
+recommendations, sundhed.dk's Patienthåndbogen, the newest Danish clinical
+guideline on ADHD in children (DMPG ADHD, November 2026), and ABC for mental
+health (National Institute of Public Health). While a sentence is said, its
+source is written under it on the screen, and the sources are said once at
+the end of a talk. A test checks that no text about health is without one.
+
+Other countries' sources come with their languages, before those are reviewed.
+
+## Review
+
+Every text is in [review.json](review.json), marked as not reviewed, and the
+screen says so on every talk. A text counts as reviewed when it has a reviewer
+and a date. Releases are blocked until every text in every language is
+reviewed – the workflow's `reviewed` job – so the skill reaches neither PyPI
+nor the Emkay store before that. I'd like professionals and the patient
+organisations (ADHD-foreningen, the autism associations) to read them through.
+
+`python tools/transcript.py da-DK søvn "Sofie" "8 år" "den første" …` prints
+a whole talk as it is said, with each sentence's source, and
+`python tools/transcript.py da-DK forældre` the part for parents.
+
+## Calm mode
+
+Calm mode comes from teacher-core ([docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md)):
+a parent turns it on per learner in the control panel, stored as a plain
+`"calm": true` – no label, no reason, no diagnosis. In a talk it says the plan
+first ("First: I tell you about sleep. Then: 3 questions. Then we are done.")
+and shows it on the screen, uses the same short words each time, says how
+many questions are left, and gives more time to answer. "I need a break"
+always works – and "a little break where you move" is still an answer in the
+talk about breaks.
+
+## Languages
+
+Danish and English first; the rest come once the texts are reviewed, through
+OVOS Localize like every other skill.
+
+## Category
+**Education**
+
+## Tags
+#education #teacher #kids #brain #autism #adhd
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

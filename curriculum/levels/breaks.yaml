@@ -1,0 +1,4 @@
+# breaks (about 6–12 years): every question of the topic
+- id: level_1
+  grade: g1
+  params: {questions: [move_daily, long_sitting]}

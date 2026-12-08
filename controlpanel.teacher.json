@@ -1,0 +1,26 @@
+{
+ "controlpanel": 1,
+ "id": "brain-teacher",
+ "title": "brain.title",
+ "group": "everyday",
+ "order": 65,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.brain.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "brain.intro"
+  },
+  {
+   "type": "text",
+   "text": "brain.privacy"
+  },
+  {
+   "type": "text",
+   "text": "brain.not_reviewed"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}

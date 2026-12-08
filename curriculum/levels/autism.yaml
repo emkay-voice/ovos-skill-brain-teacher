@@ -1,0 +1,4 @@
+# autism (about 6–12 years): every question of the topic
+- id: level_1
+  grade: g1
+  params: {questions: [noise_ears, plan_change]}
