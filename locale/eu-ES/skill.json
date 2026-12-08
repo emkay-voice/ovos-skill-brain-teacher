@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Garunaren irakaslea",
+ "description": "Ni eta nire garuna: garunak zer egiten duen, loa, atsedenaldiak, emozioak eta garun guztiak desberdinak direla. Autismoa eta AGHN haurren neurrira, gazteentzat, lagun eta anai-arrebentzat, eta zati laburrak gurasoentzat eta helduentzat. Danimarkako iturri ofizialetan oinarritua. Diagnostikorik ez, probarik ez. Automatikoki itzulia eta profesionalek oraindik berrikusi gabea.",
+ "examples": [
+  "Hitz egin nire garunari buruz",
+  "Hitz egin loari buruz",
+  "Hitz egin dezagun emozioei buruz",
+  "Zer da AGHN?",
+  "Hitz egin autismoari eta AGHNri buruz guraso gisa",
+  "Orain Sofieren txanda da"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

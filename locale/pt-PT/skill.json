@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor do cérebro",
+ "description": "Eu e o meu cérebro: o que faz o cérebro, o sono, as pausas, as emoções e que todos os cérebros são diferentes. Autismo e PHDA à medida das crianças, para jovens, para amigos e irmãos, e partes curtas para pais e adultos. Baseado em fontes oficiais dinamarquesas. Sem diagnósticos, sem testes. Traduzido automaticamente e ainda não revisto por profissionais.",
+ "examples": [
+  "Fala-me do meu cérebro",
+  "Fala-me do sono",
+  "Vamos falar de emoções",
+  "O que é a PHDA?",
+  "Fala-me de autismo e PHDA como pai",
+  "Agora é a vez da Sofie"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

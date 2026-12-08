@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Hersenleraar",
+ "description": "Ik en mijn hersenen: wat de hersenen doen, slaap, pauzes, gevoelens en dat alle hersenen verschillend zijn. Autisme en ADHD op kindniveau, voor jongeren, voor vrienden en broers en zussen, en korte delen voor ouders en volwassenen. Gebaseerd op officiële Deense bronnen. Geen diagnoses, geen tests. Machinaal vertaald en nog niet door deskundigen nagekeken.",
+ "examples": [
+  "Leer me over mijn hersenen",
+  "Vertel me over slaap",
+  "Laten we praten over gevoelens",
+  "Wat is ADHD?",
+  "Vertel me als ouder over autisme en ADHD",
+  "Nu is Sofie aan de beurt"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

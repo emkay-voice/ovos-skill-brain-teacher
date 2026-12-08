@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Maestro del cervello",
+ "description": "Io e il mio cervello: cosa fa il cervello, il sonno, le pause, le emozioni e che tutti i cervelli sono diversi. Autismo e ADHD a misura di bambino, per ragazzi, per amici e fratelli, e brevi parti per genitori e adulti. Basato su fonti ufficiali danesi. Nessuna diagnosi, nessun test. Tradotto automaticamente e non ancora rivisto da professionisti.",
+ "examples": [
+  "Parlami del mio cervello",
+  "Parlami del sonno",
+  "Parliamo di emozioni",
+  "Che cos'è l'ADHD?",
+  "Parlami di autismo e ADHD come genitore",
+  "Adesso tocca a Sofie"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

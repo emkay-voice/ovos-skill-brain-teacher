@@ -3,8 +3,20 @@
  "sources": {
   "sundhed_brain": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Hjernen og nervesystemet (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/hjerne-og-nerver/om-hjerne-og-nerver/hjernen-og-nervesystemet/",
@@ -12,8 +24,20 @@
   },
   "sundhed_brain_normal": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Hjerne, normal (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/hjerne-og-nerver/illustrationer/tegning/hjerne-normal/",
@@ -21,8 +45,20 @@
   },
   "sst_sleep": {
    "name": {
+    "ca-ES": "Sundhedsstyrelsen (Dinamarca)",
     "da-DK": "Sundhedsstyrelsen",
-    "en-US": "the Danish Health Authority"
+    "de-DE": "Sundhedsstyrelsen (Dänemark)",
+    "en-US": "the Danish Health Authority",
+    "es-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "eu-ES": "Sundhedsstyrelsen (Danimarka)",
+    "fr-FR": "Sundhedsstyrelsen (Danemark)",
+    "gl-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "it-IT": "Sundhedsstyrelsen (Danimarca)",
+    "nb-NO": "Sundhedsstyrelsen (Danmark)",
+    "nl-NL": "Sundhedsstyrelsen (Denemarken)",
+    "pt-BR": "Sundhedsstyrelsen (Dinamarca)",
+    "pt-PT": "Sundhedsstyrelsen (Dinamarca)",
+    "sv-SE": "Sundhedsstyrelsen (Danmark)"
    },
    "title": "Anbefalinger for søvnlængde – til alle aldersgrupper (2024)",
    "url": "https://www.sst.dk/-/media/Udgivelser/2024/Soevn/Anbefalinger-for-soevnlaengde.ashx",
@@ -30,8 +66,20 @@
   },
   "sst_screen": {
    "name": {
+    "ca-ES": "Sundhedsstyrelsen (Dinamarca)",
     "da-DK": "Sundhedsstyrelsen",
-    "en-US": "the Danish Health Authority"
+    "de-DE": "Sundhedsstyrelsen (Dänemark)",
+    "en-US": "the Danish Health Authority",
+    "es-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "eu-ES": "Sundhedsstyrelsen (Danimarka)",
+    "fr-FR": "Sundhedsstyrelsen (Danemark)",
+    "gl-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "it-IT": "Sundhedsstyrelsen (Danimarca)",
+    "nb-NO": "Sundhedsstyrelsen (Danmark)",
+    "nl-NL": "Sundhedsstyrelsen (Denemarken)",
+    "pt-BR": "Sundhedsstyrelsen (Dinamarca)",
+    "pt-PT": "Sundhedsstyrelsen (Dinamarca)",
+    "sv-SE": "Sundhedsstyrelsen (Danmark)"
    },
    "title": "Brug af skærm – anbefalinger til børn, unge og voksne",
    "url": "https://www.sst.dk/-/media/Borger/S%C3%B8vn/SKAERM_SST_ANBEFALINGER.ashx",
@@ -39,8 +87,20 @@
   },
   "sst_activity": {
    "name": {
+    "ca-ES": "Sundhedsstyrelsen (Dinamarca)",
     "da-DK": "Sundhedsstyrelsen",
-    "en-US": "the Danish Health Authority"
+    "de-DE": "Sundhedsstyrelsen (Dänemark)",
+    "en-US": "the Danish Health Authority",
+    "es-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "eu-ES": "Sundhedsstyrelsen (Danimarka)",
+    "fr-FR": "Sundhedsstyrelsen (Danemark)",
+    "gl-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "it-IT": "Sundhedsstyrelsen (Danimarca)",
+    "nb-NO": "Sundhedsstyrelsen (Danmark)",
+    "nl-NL": "Sundhedsstyrelsen (Denemarken)",
+    "pt-BR": "Sundhedsstyrelsen (Dinamarca)",
+    "pt-PT": "Sundhedsstyrelsen (Dinamarca)",
+    "sv-SE": "Sundhedsstyrelsen (Danmark)"
    },
    "title": "Anbefalinger for fysisk aktivitet og stillesiddende tid – børn og unge (5–17 år), 2023",
    "url": "https://www.sst.dk/-/media/Fysisk-aktivitet/OP-FA-5-til-17.ashx",
@@ -48,8 +108,20 @@
   },
   "sundhed_anxiety": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Angst hos børn (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/oevrige-sygdomme/angstlidelser-hos-boern/",
@@ -57,8 +129,20 @@
   },
   "sundhed_anger": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Sådan håndterer du vrede over for et barn (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/sygdomme/overgreb-og-omsorgssvigt-mod-boern/naar-vrede-tager-overhaand/",
@@ -66,8 +150,20 @@
   },
   "abc": {
    "name": {
+    "ca-ES": "ABC for mental sundhed (Dinamarca)",
     "da-DK": "ABC for mental sundhed",
-    "en-US": "ABC for mental health (Denmark)"
+    "de-DE": "ABC for mental sundhed (Dänemark)",
+    "en-US": "ABC for mental health (Denmark)",
+    "es-ES": "ABC for mental sundhed (Dinamarca)",
+    "eu-ES": "ABC for mental sundhed (Danimarka)",
+    "fr-FR": "ABC for mental sundhed (Danemark)",
+    "gl-ES": "ABC for mental sundhed (Dinamarca)",
+    "it-IT": "ABC for mental sundhed (Danimarca)",
+    "nb-NO": "ABC for mental sundhed (Danmark)",
+    "nl-NL": "ABC for mental sundhed (Denemarken)",
+    "pt-BR": "ABC for mental sundhed (Dinamarca)",
+    "pt-PT": "ABC for mental sundhed (Dinamarca)",
+    "sv-SE": "ABC for mental sundhed (Danmark)"
    },
    "title": "ABC for mental sundhed – Statens Institut for Folkesundhed, SDU",
    "url": "https://www.abcmentalsundhed.dk/",
@@ -75,8 +171,20 @@
   },
   "sundhed_autism": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Autismespektrumforstyrrelser hos børn og unge (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/udviklingsforstyrrelser/autismespektrumforstyrrelser/",
@@ -84,8 +192,20 @@
   },
   "sundhed_autism_adults": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Autisme hos voksne – oversigt (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/autisme/autisme-hos-voksne-oversigt/",
@@ -93,8 +213,20 @@
   },
   "sst_nkr_autism": {
    "name": {
+    "ca-ES": "Sundhedsstyrelsen (Dinamarca)",
     "da-DK": "Sundhedsstyrelsen",
-    "en-US": "the Danish Health Authority"
+    "de-DE": "Sundhedsstyrelsen (Dänemark)",
+    "en-US": "the Danish Health Authority",
+    "es-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "eu-ES": "Sundhedsstyrelsen (Danimarka)",
+    "fr-FR": "Sundhedsstyrelsen (Danemark)",
+    "gl-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "it-IT": "Sundhedsstyrelsen (Danimarca)",
+    "nb-NO": "Sundhedsstyrelsen (Danmark)",
+    "nl-NL": "Sundhedsstyrelsen (Denemarken)",
+    "pt-BR": "Sundhedsstyrelsen (Dinamarca)",
+    "pt-PT": "Sundhedsstyrelsen (Dinamarca)",
+    "sv-SE": "Sundhedsstyrelsen (Danmark)"
    },
    "title": "National klinisk retningslinje for behandling af autismespektrumforstyrrelser hos børn og unge (2021), quick guide",
    "url": "https://sst.dk/-/media/Udgivelser/2021/NKRautismespektrumforstyrrelserBornUnge/Quick-guide-NKR-autisme.ashx",
@@ -102,8 +234,20 @@
   },
   "sundhed_adhd": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "ADHD, oversigt (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-oversigt/",
@@ -111,8 +255,20 @@
   },
   "sundhed_adhd_treatment": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "ADHD, behandling (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-behandling/",
@@ -120,8 +276,20 @@
   },
   "sundhed_adhd_help": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "ADHD, hvornår bør man søge hjælp (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-hvornaar-boer-man-soege-hjaelp/",
@@ -129,8 +297,20 @@
   },
   "sst_nkr_adhd": {
    "name": {
+    "ca-ES": "Sundhedsstyrelsen (Dinamarca)",
     "da-DK": "Sundhedsstyrelsen",
-    "en-US": "the Danish Health Authority"
+    "de-DE": "Sundhedsstyrelsen (Dänemark)",
+    "en-US": "the Danish Health Authority",
+    "es-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "eu-ES": "Sundhedsstyrelsen (Danimarka)",
+    "fr-FR": "Sundhedsstyrelsen (Danemark)",
+    "gl-ES": "Sundhedsstyrelsen (Dinamarca)",
+    "it-IT": "Sundhedsstyrelsen (Danimarca)",
+    "nb-NO": "Sundhedsstyrelsen (Danmark)",
+    "nl-NL": "Sundhedsstyrelsen (Denemarken)",
+    "pt-BR": "Sundhedsstyrelsen (Dinamarca)",
+    "pt-PT": "Sundhedsstyrelsen (Dinamarca)",
+    "sv-SE": "Sundhedsstyrelsen (Danmark)"
    },
    "title": "National klinisk retningslinje for udredning og behandling af ADHD hos børn og unge (2021), quick guide",
    "url": "https://sst.dk/-/media/Udgivelser/2021/NKR-ADHD-boern-og-unge/Quick-Guide-NKR-udredning-og-behandling-af-ADHD-hos-boern-og-unge.ashx",
@@ -138,8 +318,20 @@
   },
   "dmpg_adhd_children": {
    "name": {
+    "ca-ES": "DMPG ADHD (guia danesa)",
     "da-DK": "Klinisk retningslinje (DMPG ADHD)",
-    "en-US": "Danish clinical guideline (DMPG ADHD)"
+    "de-DE": "DMPG ADHD (dänische Leitlinie)",
+    "en-US": "Danish clinical guideline (DMPG ADHD)",
+    "es-ES": "DMPG ADHD (guía danesa)",
+    "eu-ES": "DMPG ADHD (Danimarkako gida)",
+    "fr-FR": "DMPG ADHD (recommandation danoise)",
+    "gl-ES": "DMPG ADHD (guía danesa)",
+    "it-IT": "DMPG ADHD (linea guida danese)",
+    "nb-NO": "DMPG ADHD (dansk retningslinje)",
+    "nl-NL": "DMPG ADHD (Deense richtlijn)",
+    "pt-BR": "DMPG ADHD (diretriz dinamarquesa)",
+    "pt-PT": "DMPG ADHD (orientação dinamarquesa)",
+    "sv-SE": "DMPG ADHD (dansk riktlinje)"
    },
    "title": "Non-farmakologisk behandling til ADHD hos børn og unge, version 1.0 (DMPG ADHD, nov. 2026), på sundhed.dk",
    "url": "https://www.sundhed.dk/sundhedsfaglig/kvalitet/kliniske-retningslinjer/selskaber/dmpg-adhd/non-farmakologisk-behandling-til-adhd-hos-boern-og-unge/",
@@ -147,8 +339,20 @@
   },
   "sundhed_puberty": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "Puberteten, tanker og følelser (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/om-boern/pubertet/puberteten-tanker-og-foelelser/",
@@ -156,8 +360,20 @@
   },
   "sundhed_adhd_adults": {
    "name": {
+    "ca-ES": "sundhed.dk",
     "da-DK": "sundhed.dk",
-    "en-US": "sundhed.dk"
+    "de-DE": "sundhed.dk",
+    "en-US": "sundhed.dk",
+    "es-ES": "sundhed.dk",
+    "eu-ES": "sundhed.dk",
+    "fr-FR": "sundhed.dk",
+    "gl-ES": "sundhed.dk",
+    "it-IT": "sundhed.dk",
+    "nb-NO": "sundhed.dk",
+    "nl-NL": "sundhed.dk",
+    "pt-BR": "sundhed.dk",
+    "pt-PT": "sundhed.dk",
+    "sv-SE": "sundhed.dk"
    },
    "title": "ADHD hos voksne (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-hos-voksne/",
@@ -165,8 +381,20 @@
   },
   "dmpg_adhd_adults": {
    "name": {
+    "ca-ES": "DMPG ADHD (guia danesa)",
     "da-DK": "Klinisk retningslinje (DMPG ADHD)",
-    "en-US": "Danish clinical guideline (DMPG ADHD)"
+    "de-DE": "DMPG ADHD (dänische Leitlinie)",
+    "en-US": "Danish clinical guideline (DMPG ADHD)",
+    "es-ES": "DMPG ADHD (guía danesa)",
+    "eu-ES": "DMPG ADHD (Danimarkako gida)",
+    "fr-FR": "DMPG ADHD (recommandation danoise)",
+    "gl-ES": "DMPG ADHD (guía danesa)",
+    "it-IT": "DMPG ADHD (linea guida danese)",
+    "nb-NO": "DMPG ADHD (dansk retningslinje)",
+    "nl-NL": "DMPG ADHD (Deense richtlijn)",
+    "pt-BR": "DMPG ADHD (diretriz dinamarquesa)",
+    "pt-PT": "DMPG ADHD (orientação dinamarquesa)",
+    "sv-SE": "DMPG ADHD (dansk riktlinje)"
    },
    "title": "Non-farmakologisk behandling af ADHD hos voksne, version 1.0 (DMPG ADHD, nov. 2026), på sundhed.dk",
    "url": "https://www.sundhed.dk/sundhedsfaglig/kvalitet/kliniske-retningslinjer/selskaber/dmpg-adhd/non-farmakologisk-behandling-af-adhd-hos-voksne/",

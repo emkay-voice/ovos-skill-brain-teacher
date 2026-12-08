@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur du cerveau",
+ "description": "Moi et mon cerveau : ce que fait le cerveau, le sommeil, les pauses, les émotions, et tous les cerveaux sont différents. L'autisme et le TDAH à hauteur d'enfant, pour les ados, pour les amis et la fratrie, et de courtes parties pour les parents et les adultes. Basé sur des sources officielles danoises. Pas de diagnostic, pas de test. Traduit automatiquement et pas encore relu par des professionnels.",
+ "examples": [
+  "Parle-moi de mon cerveau",
+  "Parle-moi du sommeil",
+  "Parlons des émotions",
+  "C'est quoi le TDAH ?",
+  "Parle-moi de l'autisme et du TDAH en tant que parent",
+  "C'est au tour de Sofie"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

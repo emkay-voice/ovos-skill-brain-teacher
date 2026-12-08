@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Gehirnlehrer",
+ "description": "Ich und mein Gehirn: was das Gehirn macht, Schlaf, Pausen, Gefühle und dass alle Gehirne verschieden sind. Autismus und ADHS kindgerecht, für Jugendliche, für Freunde und Geschwister, und kurze Teile für Eltern und Erwachsene. Beruht auf offiziellen dänischen Quellen. Keine Diagnosen, keine Tests. Maschinell übersetzt und noch nicht von Fachleuten geprüft.",
+ "examples": [
+  "Erzähl mir von meinem Gehirn",
+  "Erzähl mir von Schlaf",
+  "Lass uns über Gefühle reden",
+  "Was ist ADHS?",
+  "Erzähl mir als Elternteil von Autismus und ADHS",
+  "Jetzt ist Sofie dran"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

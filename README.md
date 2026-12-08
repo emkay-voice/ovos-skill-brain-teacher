@@ -92,7 +92,8 @@ health (National Institute of Public Health). While a sentence is said, its
 source is written under it on the screen, and the sources are said once at
 the end of a talk. A test checks that no text about health is without one.
 
-Other countries' sources come with their languages, before those are reviewed.
+The translations use the same Danish sources for now; other countries' sources
+come with each language's review.
 
 ## Review
 
@@ -120,8 +121,15 @@ talk about breaks.
 
 ## Languages
 
-Danish and English first; the rest come once the texts are reviewed, through
-OVOS Localize like every other skill.
+All 14 Emkay languages: ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR,
+gl-ES, it-IT, nb-NO, nl-NL, pt-BR, pt-PT and sv-SE. Danish is the original
+and English is written alongside it; the other twelve are machine translated
+and, like everything else here, not reviewed. They still rest on the Danish
+sources and say so ("the Danish health authority"), and the Danish patient
+organisations keep their Danish names. Each language gets its own country's
+sources and organisations when it is reviewed – until then the review gate
+keeps them out of releases. Corrections go through OVOS Localize like every
+other skill.
 
 ## Category
 **Education**

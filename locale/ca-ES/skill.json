@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre del cervell",
+ "description": "Jo i el meu cervell: què fa el cervell, la son, les pauses, les emocions i que tots els cervells són diferents. Autisme i TDAH a l'altura dels infants, per a joves, per a amics i germans, i parts curtes per a pares i adults. Basat en fonts oficials daneses. Sense diagnòstics, sense proves. Traduït automàticament i encara no revisat per professionals.",
+ "examples": [
+  "Parla'm del meu cervell",
+  "Parla'm de la son",
+  "Parlem de les emocions",
+  "Què és el TDAH?",
+  "Parla'm de l'autisme i el TDAH com a pare",
+  "Ara li toca a la Sofie"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}

@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-brain-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
+ "package_name": "ovos-skill-brain-teacher",
+ "pip_spec": "ovos-skill-brain-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre do cerebro",
+ "description": "Eu e o meu cerebro: que fai o cerebro, o sono, as pausas, as emocións e que todos os cerebros son diferentes. Autismo e TDAH á altura dos nenos, para mozos, para amigos e irmáns, e partes curtas para pais e adultos. Baseado en fontes oficiais danesas. Sen diagnósticos, sen probas. Traducido automaticamente e aínda non revisado por profesionais.",
+ "examples": [
+  "Fálame do meu cerebro",
+  "Fálame do sono",
+  "Falemos das emocións",
+  "Que é o TDAH?",
+  "Fálame do autismo e o TDAH como pai",
+  "Agora tócalle á Sofie"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "kids",
+  "brain",
+  "autism",
+  "adhd"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png"
+}
