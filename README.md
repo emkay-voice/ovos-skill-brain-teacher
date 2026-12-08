@@ -108,6 +108,10 @@ organisations (ADHD-foreningen, the autism associations) to read them through.
 a whole talk as it is said, with each sentence's source, and
 `python tools/transcript.py da-DK forældre` the part for parents.
 
+## A guide for parents, pedagogues and reviewers
+
+[docs/guide](docs/guide/README.md), in Danish and English, also as PDFs: what the teacher is and isn't, how a talk goes and calm mode, the limits, safety and privacy, every talk with each sentence and its source, the parts for grown-ups, the sources, and a review sheet with one line per text. It is what goes to the professionals and patient organisations who review the texts. Most of it is made from the teacher itself by `tools/make_guide.py` (`--pdf` needs `pip install markdown weasyprint`).
+
 ## Calm mode
 
 Calm mode comes from teacher-core ([docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md)):
