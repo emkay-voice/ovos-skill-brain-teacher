@@ -1,5 +1,5 @@
 {
- "_about": "Where every text the brain teacher says about health comes from. 'texts' maps a dialog (the same in every language) to its sources; 'checked' is the day the source was last read through. Texts not listed are the talk's own words (greetings, 'here comes the next question') and say nothing about health.",
+ "_about": "Where every text the brain teacher says about health comes from. 'texts' maps a dialog (the same in every language) to its sources; 'checked' is the day the source was last read through. Texts not listed are the talk's own words (greetings, 'here comes the next question', 'you decide who gets to know') and say nothing about health.",
  "sources": {
   "sundhed_brain": {
    "name": {
@@ -143,6 +143,33 @@
    },
    "title": "Non-farmakologisk behandling til ADHD hos børn og unge, version 1.0 (DMPG ADHD, nov. 2026), på sundhed.dk",
    "url": "https://www.sundhed.dk/sundhedsfaglig/kvalitet/kliniske-retningslinjer/selskaber/dmpg-adhd/non-farmakologisk-behandling-til-adhd-hos-boern-og-unge/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_puberty": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "Puberteten, tanker og følelser (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/om-boern/pubertet/puberteten-tanker-og-foelelser/",
+   "checked": "2026-12-08"
+  },
+  "sundhed_adhd_adults": {
+   "name": {
+    "da-DK": "sundhed.dk",
+    "en-US": "sundhed.dk"
+   },
+   "title": "ADHD hos voksne (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/psyke-hos-boern/sygdomme/adhd/adhd-hos-voksne/",
+   "checked": "2026-12-08"
+  },
+  "dmpg_adhd_adults": {
+   "name": {
+    "da-DK": "Klinisk retningslinje (DMPG ADHD)",
+    "en-US": "Danish clinical guideline (DMPG ADHD)"
+   },
+   "title": "Non-farmakologisk behandling af ADHD hos voksne, version 1.0 (DMPG ADHD, nov. 2026), på sundhed.dk",
+   "url": "https://www.sundhed.dk/sundhedsfaglig/kvalitet/kliniske-retningslinjer/selskaber/dmpg-adhd/non-farmakologisk-behandling-af-adhd-hos-voksne/",
    "checked": "2026-12-08"
   }
  },
@@ -379,8 +406,145 @@
    "sundhed_adhd_treatment"
   ],
   "parents_7": [
-   "sundhed_autism",
+   "sundhed_autism_adults",
    "sundhed_adhd_help"
+  ],
+  "talk_friends_1": [
+   "sundhed_autism",
+   "sundhed_adhd"
+  ],
+  "talk_friends_2": [
+   "sundhed_autism"
+  ],
+  "talk_friends_3": [
+   "sundhed_autism"
+  ],
+  "talk_friends_4": [
+   "sundhed_adhd"
+  ],
+  "talk_friends_5": [
+   "sundhed_autism",
+   "sundhed_adhd_treatment"
+  ],
+  "close_friends_1": [
+   "sundhed_adhd_help"
+  ],
+  "step_why_friend_change": [
+   "sundhed_autism"
+  ],
+  "step_why_friend_noise": [
+   "sundhed_autism"
+  ],
+  "talk_teen_brain_1": [
+   "sundhed_puberty"
+  ],
+  "talk_teen_brain_2": [
+   "sundhed_puberty"
+  ],
+  "talk_teen_brain_3": [
+   "sundhed_puberty"
+  ],
+  "talk_teen_brain_4": [
+   "sundhed_puberty"
+  ],
+  "talk_teen_brain_5": [
+   "sst_sleep",
+   "sst_screen"
+  ],
+  "talk_teen_brain_6": [
+   "sst_activity"
+  ],
+  "close_teen_brain_1": [
+   "sundhed_puberty"
+  ],
+  "step_why_teen_sleep": [
+   "sst_sleep"
+  ],
+  "step_why_teen_say_no": [
+   "sundhed_puberty"
+  ],
+  "talk_teen_diagnoses_1": [
+   "sundhed_autism",
+   "sundhed_adhd"
+  ],
+  "talk_teen_diagnoses_2": [
+   "sundhed_autism_adults",
+   "sundhed_adhd"
+  ],
+  "talk_teen_diagnoses_3": [
+   "sundhed_adhd_adults"
+  ],
+  "talk_teen_diagnoses_4": [
+   "sundhed_autism_adults"
+  ],
+  "close_teen_diagnoses_1": [
+   "sundhed_adhd_treatment"
+  ],
+  "step_why_teen_quiet_inside": [
+   "sundhed_adhd",
+   "sundhed_adhd_adults"
+  ],
+  "step_why_teen_looks": [
+   "sundhed_autism_adults",
+   "sundhed_adhd"
+  ],
+  "talk_teen_help_1": [
+   "sundhed_adhd_help"
+  ],
+  "talk_teen_help_2": [
+   "sundhed_adhd_help"
+  ],
+  "talk_teen_help_3": [
+   "sundhed_adhd_help"
+  ],
+  "talk_teen_help_4": [
+   "sundhed_adhd_treatment",
+   "sundhed_autism",
+   "dmpg_adhd_children"
+  ],
+  "close_teen_help_1": [
+   "sundhed_adhd_help"
+  ],
+  "step_why_teen_who_decides": [
+   "sundhed_adhd_help"
+  ],
+  "step_why_teen_first_step": [
+   "sundhed_adhd_help"
+  ],
+  "adults_1": [
+   "sundhed_autism_adults"
+  ],
+  "adults_2": [
+   "sundhed_adhd_adults"
+  ],
+  "adults_3": [
+   "dmpg_adhd_adults"
+  ],
+  "adults_4": [
+   "sundhed_autism_adults"
+  ],
+  "adults_5": [
+   "sundhed_autism_adults"
+  ],
+  "adults_6": [
+   "sundhed_adhd_adults"
+  ],
+  "adults_7": [
+   "sundhed_autism_adults",
+   "sundhed_adhd_help"
+  ],
+  "qa_what_autism": [
+   "sundhed_autism"
+  ],
+  "qa_what_adhd": [
+   "sundhed_adhd"
+  ],
+  "qa_why_sleep": [
+   "sst_sleep"
+  ],
+  "qa_explain_child": [
+   "sundhed_adhd_treatment",
+   "sundhed_autism"
   ]
  }
 }

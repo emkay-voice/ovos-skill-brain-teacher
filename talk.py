@@ -25,8 +25,9 @@ If a child says something serious, teacher-core's safety layer takes over:
 every answer goes through ``ask``, which listens for it, and the talk stops
 there – not counted, no goodbye, nothing kept.
 
-``ParentTalk`` is the short part for parents: no learner, no questions,
-nothing kept – the same sentences-with-sources.
+``GrownUpTalk`` is the short part for parents, or for adults with their own
+diagnosis: no learner, no questions, nothing kept – the same
+sentences-with-sources.
 """
 from typing import Callable, List, Optional
 
@@ -84,7 +85,7 @@ class _Sourced(Session):
         return out
 
     def numbered(self, prefix: str):
-        """Say prefix_1, prefix_2 … as long as they exist."""
+        """Say prefix_1, prefix_2 … as long as they exist, each with its source."""
         n = 1
         while self.r.has(f"{prefix}_{n}"):
             self.say_text(f"{prefix}_{n}")
@@ -137,6 +138,7 @@ class Talk(_Sourced):
         if self.calm:
             self._plan(len(questions))
         self.numbered(f"talk_{eid}")
+        self.numbered(f"values_{eid}")          # "you decide who gets to know" – no source, no claim
         self.plan_at(1)
         self.say("questions_intro")
         for n, p in enumerate(questions):
@@ -182,18 +184,20 @@ class Talk(_Sourced):
         self.say("talk_bye", {"name": self.learner["name"]})
 
 
-class ParentTalk(_Sourced):
-    """For parents and other grown-ups: what the official Danish advice says,
+class GrownUpTalk(_Sourced):
+    """For grown-ups – parents (``part="parents"``) or adults with their own
+    diagnosis (``part="adults"``): what the official Danish advice says,
     sentence by sentence, each with its source. Nobody is asked anything."""
 
-    def __init__(self, teacher: Teacher, sources: Sources, seed: Optional[int] = None):
+    def __init__(self, teacher: Teacher, sources: Sources, part: str = "parents", seed: Optional[int] = None):
         super().__init__(teacher, sources, seed)
+        self.part = part
         self.listening = False
 
     def _run(self):
-        self.board.clear(self.r.line("parents_title"))
-        self.say("parents_start")
-        self.numbered("parents")
+        self.board.clear(self.r.line(self.part + "_title"))
+        self.say(self.part + "_start")
+        self.numbered(self.part)
         self.say_sources()
         yield from ()
 
@@ -202,4 +206,4 @@ class ParentTalk(_Sourced):
             return
         self.done = True
         if not stopped:
-            self.say("parents_bye")
+            self.say(self.part + "_bye")

@@ -11,13 +11,14 @@ from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_eng
 from ovos_utils.fakebus import FakeBus
 
 from ovos_skill_brain_teacher import BrainTeacherSkill
-from ovos_skill_brain_teacher.engines import DIFFERENT, MY_BRAIN, QUESTIONS, all_engines
+from ovos_skill_brain_teacher.engines import DIFFERENT, KEPT, MY_BRAIN, QUESTIONS, TEEN, all_engines
 from ovos_skill_brain_teacher.sources import Sources
 
 ROOT = dirname(dirname(__file__))
 LOCALE = join(ROOT, "locale")
 CURRICULUM = join(ROOT, "curriculum")
-LANGS = ["da-DK", "en-US"]
+#: every language; Danish first, as the one the others are checked against
+LANGS = ["da-DK"] + sorted(d for d in os.listdir(LOCALE) if d != "da-DK")
 
 
 # ---- the engines and texts -----------------------------------------------------
@@ -62,7 +63,7 @@ def _texts(lang):
 
 # ---- sources: every text about health names where it comes from -----------------
 
-HEALTH = re.compile(r"^(talk_[a-z]+_\d|close_|step_why_|parents_\d|diagnosis_\d)")
+HEALTH = re.compile(r"^(talk_[a-z_]+_\d|close_|step_why_|parents_\d|adults_\d|diagnosis_\d|qa_what_|qa_why_|qa_explain_)")
 
 
 def test_every_text_about_health_has_a_source():
@@ -105,9 +106,11 @@ def test_no_diagnosis_no_test_no_medicine(lang, words):
 
 def test_the_questions_never_ask_about_the_childs_own_brain():
     """In the diagnosis part the questions are about other children and brains
-    in general – "a girl in the class", "a boy with ADHD" – never "you"."""
+    in general – "a girl in the class", "a boy with ADHD" – never "you". (Being
+    a good friend talks to the child about a friend: "you and a friend with
+    autism" – that is the friend's brain, not the child's.)"""
     for lang, you in (("da-DK", r"\b(du|dig|din|dit|dine)\b"), ("en-US", r"\b(you|your)\b")):
-        for topic in DIFFERENT:
+        for topic in [t for t in DIFFERENT if t != "friends"] + ["teen_diagnoses", "teen_help"]:
             for q in QUESTIONS[topic]:
                 with open(join(LOCALE, lang, f"q_{q}.dialog"), encoding="utf-8") as f:
                     text = f.read().lower()
@@ -203,7 +206,7 @@ def test_only_me_and_my_brain_is_kept_never_the_answers(skill, monkeypatch, tmp_
         assert said not in json.dumps(mine), said
 
 
-@pytest.mark.parametrize("topic", ["autisme", "ADHD", "hvad der hjælper"])
+@pytest.mark.parametrize("topic", ["autisme", "ADHD", "hvad der hjælper", "at være en god ven"])
 def test_the_diagnosis_part_is_kept_nowhere(skill, monkeypatch, tmp_path, topic):
     """Not even that it was talked about: nothing in the learner, the
     overview, the staff room section or the PDF."""
@@ -211,7 +214,7 @@ def test_the_diagnosis_part_is_kept_nowhere(skill, monkeypatch, tmp_path, topic)
     text = _talk(skill, topic, ["jeg hedder Ida", "jeg er ni år"] + ["den første"] * 3)
     assert "Tak" in text                                 # the talk went all the way through
     raw = _raw(tmp_path).lower()
-    for word in ("autism", "adhd", "helps", "autisme", "hjælper"):
+    for word in ("autism", "adhd", "helps", "friends", "autisme", "hjælper", "ven"):
         assert word not in raw, word
     learner = skill.progress.learner()
     assert skill.section(learner)["topics"] == []
@@ -307,3 +310,50 @@ def test_i_need_a_break_is_a_break_but_a_little_break_is_a_choice(skill, monkeyp
     reader = skill._teacher().reader
     assert reader.read("en lille pause", p) == ("answer", "move_break")
     assert reader.read("jeg har brug for en pause", p) == ("command", "pause")
+
+
+def test_only_kept_topics_are_ever_kept():
+    assert set(KEPT) == set(MY_BRAIN) | {"teen_brain"}
+    assert not set(KEPT) & (set(DIFFERENT) | {"teen_diagnoses", "teen_help"})
+
+
+def test_a_teenager_gets_the_teenagers_talk_and_only_puberty_is_kept(skill, monkeypatch, tmp_path):
+    lang(monkeypatch, "da-DK")
+    skill.progress.add("Noah", "g8")
+    skill.progress.save()
+    text = _talk(skill, "ADHD", ["den første", "den anden"])
+    assert "autisme og ADHD for unge" in text and "Om du vil fortælle andre om det, er dit eget valg" in text
+    skill.said = []
+    text = _talk(skill, "søvn", ["den første", "den anden"])
+    assert "8 til 10 timer" in text
+    data = json.loads(_raw(tmp_path))["learners"]["noah"]
+    assert list(data["teachers"]["brain"]) == ["teen_brain"]
+    assert skill.choose(data)[0] == "teen_brain"
+
+
+def test_the_adults_part(skill, monkeypatch, tmp_path):
+    lang(monkeypatch, "da-DK")
+    skill.handle_adults(Message("x", {"utterance": "jeg er voksen med adhd"}))
+    text = " ".join(skill.said)
+    assert "sent" in text and "psykiater" in text and "Autismeforeningen" in text
+    assert not skill.progress.names()
+
+
+@pytest.mark.parametrize("lang_,said,key", [
+    ("da-DK", "hvad er adhd egentlig", "qa_what_adhd"),
+    ("da-DK", "hvorfor skal man sove", "qa_why_sleep"),
+    ("da-DK", "hvordan forklarer jeg mit barn at det har autisme", "qa_explain_child"),
+    ("en-US", "what is autism", "qa_what_autism"),
+])
+def test_everyday_questions(skill, monkeypatch, lang_, said, key):
+    lang(monkeypatch, lang_)
+    qa = skill.answer_question(said)
+    assert qa and qa["answer"] == skill._teacher().renderer.line(key) and qa["conf"] >= 0.9
+    assert skill.answer_question("hvad er klokken") is None
+
+
+def test_every_language_has_its_source_names():
+    src = Sources()
+    for sid in src.sources:
+        for lang_ in LANGS:
+            assert src.name(sid, lang_), (sid, lang_)

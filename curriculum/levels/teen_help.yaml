@@ -1,0 +1,4 @@
+# teen_help (about 13–17 years): every question of the topic
+- id: level_1
+  grade: g7
+  params: {questions: [teen_who_decides, teen_first_step]}

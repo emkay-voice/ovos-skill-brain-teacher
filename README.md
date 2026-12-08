@@ -11,8 +11,11 @@
 *Me and my brain*, by voice. For every child (about 6–12 years): what the
 brain does, sleep, breaks and moving, feelings, and that all brains are
 different. Then *when the brain works a little differently*: autism and ADHD
-at a child's level, strengths, what helps, and a grown-up you feel safe with.
-And a short part for parents. Short, calm talks with small *what do you
+at a child's level, strengths, what helps, a grown-up you feel safe with, and
+being a good friend (for siblings and classmates). Teenagers (about 13–17) get
+the brain in puberty, autism and ADHD, and assessment and help. And short
+parts for parents and for adults with their own diagnosis, and short answers
+to everyday questions ("what is ADHD?"). Short, calm talks with small *what do you
 think?* questions – nobody is ever wrong. Made for
 [Emkay](https://github.com/emkay-voice/emkay), works on any
 [OpenVoiceOS](https://openvoiceos.org).
@@ -32,6 +35,8 @@ the shared library behind Emkay's teachers, as a partner to the body teacher.
 - "Tell me about sleep", "let's talk about feelings", "tell me about ADHD", "tell me about autism"
 - "Lær mig om min hjerne", "fortæl mig om søvn", "fortæl mig om ADHD"
 - "Tell me about autism and ADHD as a parent" – the part for parents
+- "Tell me about ADHD in adults", "I got a late diagnosis" – the part for adults
+- "What is autism?", "why do we sleep?", "how do I explain to my child that it has ADHD?" – a short answer with its source, in OVOS' common query
 - "Do I have ADHD?" – how an assessment goes and where to ask; never an answer
 - "Which topics have we talked about in the brain teacher?"
 - "It's Sofie's turn"
@@ -49,6 +54,11 @@ the shared library behind Emkay's teachers, as a partner to the body teacher.
 | When the brain works a little differently | Autism | Born with it; very different people; strong interests; senses; predictable days help |
 | | ADHD | Born with it, runs in families; attention, sitting still, waiting; not naughtiness; structure, small pieces, breaks |
 | | What helps | Strengths; a plan with pictures; breaks and quiet places; tell a grown-up you feel safe with |
+| | Being a good friend | For siblings and classmates: quiet places, saying changes in good time, not naughtiness, everyone's strengths |
+| Teenagers (13–17) | The brain in puberty | Mood swings are normal and get better; impulses; saying no; 8–10 hours' sleep; moving |
+| | Autism and ADHD | Born with it; different in different people; inner restlessness; late diagnoses; whether to tell others is your choice |
+| | Assessment and help | Who to talk to; how an assessment goes; only a specialist diagnoses, not a test online; what help is |
+| For adults | | Late diagnoses; ADHD with age; psychoeducation and involving your family; what you can do yourself; where to get help; patient organisations |
 | For parents | | What the diagnoses are; where to ask (school, PPR, your doctor); psychoeducation and parent training; structure; myths about diet; patient organisations |
 
 ## The limits
@@ -60,7 +70,8 @@ the shared library behind Emkay's teachers, as a partner to the body teacher.
   only a specialist makes the diagnosis.
 - **No advice on medicine** – only "ask the doctor". No cures.
 - **A diagnosis is never stored.** Only *topic talked about* is kept, and only
-  for the five *Me and my brain* topics. That autism, ADHD or *what helps*
+  for the five *Me and my brain* topics and *the brain in puberty*. That
+  autism, ADHD, *what helps*, *being a good friend* or *assessment and help*
   was talked about is kept nowhere – not in the learner, the control panel,
   the staff room, a PDF or a sync. A test checks it.
 - **Respectful language**, about both strengths and difficulties. Talking to a

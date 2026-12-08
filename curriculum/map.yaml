@@ -1,7 +1,8 @@
-# The brain teacher for children (about 6–12 years). Our own order, built on
-# official Danish sources (sources.json) – not a school curriculum. The goals
-# are talked about, never tested. Only the "Me and my brain" topics are ever
-# kept as talked about; the diagnosis part is kept nowhere.
+# The brain teacher for children (about 6–12) and teenagers (13–17). Our own
+# order, built on official Danish sources (sources.json) – not a school
+# curriculum. The goals are talked about, never tested. Only the "Me and my
+# brain" topics and "the brain in puberty" are ever kept as talked about; the
+# diagnosis part is kept nowhere.
 g1:
   - goal: brain
     practise: [brain/level_1]
@@ -19,3 +20,12 @@ g1:
     practise: [adhd/level_1]
   - goal: helps
     practise: [helps/level_1]
+  - goal: friends
+    practise: [friends/level_1]
+g7:
+  - goal: teen_brain
+    practise: [teen_brain/level_1]
+  - goal: teen_diagnoses
+    practise: [teen_diagnoses/level_1]
+  - goal: teen_help
+    practise: [teen_help/level_1]

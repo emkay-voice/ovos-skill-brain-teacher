@@ -53,18 +53,43 @@ QUESTIONS = {
         "whose_fault": ("nobodys_fault", "someones_fault"),     # said "yes" first: see FIXED_ORDER
         "who_to_tell": ("safe_grownup", "nobody"),
     },
+    # for siblings and classmates: being a good friend
+    "friends": {
+        "friend_change": ("say_early", "just_change"),
+        "friend_noise": ("quiet_together", "shout_louder"),
+    },
+    # teenagers (about 13–17)
+    "teen_brain": {
+        "teen_sleep": ("eight_ten_hours", "five_six_hours"),
+        "teen_say_no": ("say_no", "do_like_others"),
+    },
+    "teen_diagnoses": {
+        "teen_quiet_inside": ("yes_can", "no_cannot"),
+        "teen_looks": ("differs", "same_for_all"),
+    },
+    "teen_help": {
+        "teen_who_decides": ("specialist", "online_test"),
+        "teen_first_step": ("talk_to_someone", "guess_alone"),
+    },
 }
 
-#: the two parts for children, in the order they are taught
+#: the parts, in the order they are taught
 MY_BRAIN = ["brain", "sleep", "breaks", "feelings", "different"]
-DIFFERENT = ["autism", "adhd", "helps"]
-TOPICS = MY_BRAIN + DIFFERENT
+DIFFERENT = ["autism", "adhd", "helps", "friends"]
+TEEN = ["teen_brain", "teen_diagnoses", "teen_help"]
+TOPICS = MY_BRAIN + DIFFERENT + TEEN
+
+#: the only topics ever kept as "talked about" – nothing about a diagnosis
+KEPT = MY_BRAIN + ["teen_brain"]
+
+#: (grade_from, grade_to) – the rest are for about 6–12 years (g1–g6)
+GRADES = {topic: ("g7", "g10") for topic in TEEN}
 
 #: yes or no: the two choices are always said in this order, yes first
-FIXED_ORDER = {"same_time", "scared_ok", "whose_fault"}
+FIXED_ORDER = {"same_time", "scared_ok", "whose_fault", "teen_quiet_inside"}
 
 #: the "yes" choices of the yes-or-no questions
-YES = {"same_time", "ok", "someones_fault"}
+YES = {"same_time", "ok", "someones_fault", "yes_can"}
 
 
 class Questions(Engine):
@@ -75,6 +100,7 @@ class Questions(Engine):
 
     def __init__(self, topic: str):
         self.id = topic
+        self.grade_from, self.grade_to = GRADES.get(topic, ("g1", "g6"))
         self.params = [Param("questions", "list", choices=list(QUESTIONS[topic]))]
 
     def make(self, params, rng):

@@ -1,12 +1,87 @@
 {
- "_about": "Every text the brain teacher says or shows, and whether professionals (and patient organisations) have reviewed it. A text is reviewed when it has a reviewer and a date. Releases are blocked, and the skill stays out of the Emkay store, until every text in every language is reviewed (the workflow's 'reviewed' job, tests/test_brain.py).",
+ "_about": "Every text the brain teacher says or shows, and whether professionals (and patient organisations) have reviewed it. A text is reviewed when it has a reviewer and a date. Languages other than da-DK and en-US are machine translated. Releases are blocked, and the skill stays out of the Emkay store, until every text in every language is reviewed (the workflow's 'reviewed' job, tests/test_brain.py).",
  "da-DK": {
+  "adults.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_6.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_7.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "answer_is.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "ask_again.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_explain_child.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_what_adhd.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_what_autism.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_why_sleep.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -86,12 +161,32 @@
    "by": null,
    "date": null
   },
+  "close_friends_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "close_helps_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "close_sleep_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_brain_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_help_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -156,6 +251,11 @@
    "by": null,
    "date": null
   },
+  "group_teen.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_adhd.dialog": {
    "reviewed": false,
    "by": null,
@@ -186,12 +286,32 @@
    "by": null,
    "date": null
   },
+  "hint_friends.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_helps.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "hint_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_brain.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_diagnoses.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_help.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -281,6 +401,36 @@
    "by": null,
    "date": null
   },
+  "opt_differs.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_differs.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_do_like_others.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_do_like_others.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_eight_ten_hours.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_eight_ten_hours.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_five_hours.dialog": {
    "reviewed": false,
    "by": null,
@@ -301,6 +451,26 @@
    "by": null,
    "date": null
   },
+  "opt_five_six_hours.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_five_six_hours.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_guess_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_guess_alone.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_in_brain.dialog": {
    "reviewed": false,
    "by": null,
@@ -317,6 +487,16 @@
    "date": null
   },
   "opt_in_toes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_just_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_just_change.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -357,6 +537,16 @@
    "date": null
   },
   "opt_naughty.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_cannot.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_cannot.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -421,6 +611,16 @@
    "by": null,
    "date": null
   },
+  "opt_online_test.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_online_test.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_pull_yourself_together.dialog": {
    "reviewed": false,
    "by": null,
@@ -441,6 +641,16 @@
    "by": null,
    "date": null
   },
+  "opt_quiet_together.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_quiet_together.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_safe_grownup.dialog": {
    "reviewed": false,
    "by": null,
@@ -451,12 +661,52 @@
    "by": null,
    "date": null
   },
+  "opt_same_for_all.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_same_for_all.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_same_time.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_same_time.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_early.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_early.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_shout_louder.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_shout_louder.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -491,12 +741,32 @@
    "by": null,
    "date": null
   },
+  "opt_specialist.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_specialist.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_surprise.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_surprise.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_talk_to_someone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_talk_to_someone.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -537,6 +807,16 @@
    "date": null
   },
   "opt_video_in_bed.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_yes_can.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_yes_can.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -621,6 +901,16 @@
    "by": null,
    "date": null
   },
+  "q_friend_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_friend_noise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_heart_asleep.dialog": {
    "reviewed": false,
    "by": null,
@@ -681,12 +971,72 @@
    "by": null,
    "date": null
   },
+  "q_teen_first_step.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_looks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_quiet_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_who_decides.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_who_to_tell.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "q_whose_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_explain_child.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_parents.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_talk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_what_adhd.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_what_autism.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_why_sleep.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -722,6 +1072,16 @@
    "date": null
   },
   "step_why_drawing_maths.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_noise.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -782,6 +1142,36 @@
    "date": null
   },
   "step_why_sit_still.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_first_step.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_looks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_quiet_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_who_decides.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -941,6 +1331,31 @@
    "by": null,
    "date": null
   },
+  "talk_friends_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_helps_1.dialog": {
    "reviewed": false,
    "by": null,
@@ -982,6 +1397,76 @@
    "date": null
   },
   "talk_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_6.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_4.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1046,6 +1531,16 @@
    "by": null,
    "date": null
   },
+  "topic_friends.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_friends.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "topic_helps.dialog": {
    "reviewed": false,
    "by": null,
@@ -1066,19 +1561,139 @@
    "by": null,
    "date": null
   },
+  "topic_teen_brain.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_brain.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_diagnoses.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_diagnoses.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_help.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "values_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "values_teen_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "which_different.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "which_teen.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   }
  },
  "en-US": {
+  "adults.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_6.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_7.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_bye.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "adults_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "answer_is.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "ask_again.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_explain_child.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_what_adhd.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_what_autism.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_why_sleep.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1158,12 +1773,32 @@
    "by": null,
    "date": null
   },
+  "close_friends_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "close_helps_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "close_sleep_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_brain_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teen_help_1.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1228,6 +1863,11 @@
    "by": null,
    "date": null
   },
+  "group_teen.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_adhd.dialog": {
    "reviewed": false,
    "by": null,
@@ -1258,12 +1898,32 @@
    "by": null,
    "date": null
   },
+  "hint_friends.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_helps.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "hint_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_brain.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_diagnoses.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teen_help.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1353,6 +2013,36 @@
    "by": null,
    "date": null
   },
+  "opt_differs.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_differs.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_do_like_others.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_do_like_others.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_eight_ten_hours.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_eight_ten_hours.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_five_hours.dialog": {
    "reviewed": false,
    "by": null,
@@ -1373,6 +2063,26 @@
    "by": null,
    "date": null
   },
+  "opt_five_six_hours.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_five_six_hours.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_guess_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_guess_alone.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_in_brain.dialog": {
    "reviewed": false,
    "by": null,
@@ -1389,6 +2099,16 @@
    "date": null
   },
   "opt_in_toes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_just_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_just_change.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1429,6 +2149,16 @@
    "date": null
   },
   "opt_naughty.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_cannot.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_no_cannot.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1493,6 +2223,16 @@
    "by": null,
    "date": null
   },
+  "opt_online_test.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_online_test.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_pull_yourself_together.dialog": {
    "reviewed": false,
    "by": null,
@@ -1513,6 +2253,16 @@
    "by": null,
    "date": null
   },
+  "opt_quiet_together.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_quiet_together.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_safe_grownup.dialog": {
    "reviewed": false,
    "by": null,
@@ -1523,12 +2273,52 @@
    "by": null,
    "date": null
   },
+  "opt_same_for_all.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_same_for_all.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_same_time.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_same_time.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_early.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_early.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_say_no.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_shout_louder.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_shout_louder.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1563,12 +2353,32 @@
    "by": null,
    "date": null
   },
+  "opt_specialist.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_specialist.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "opt_surprise.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "opt_surprise.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_talk_to_someone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_talk_to_someone.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1609,6 +2419,16 @@
    "date": null
   },
   "opt_video_in_bed.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_yes_can.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_yes_can.voc": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1693,6 +2513,16 @@
    "by": null,
    "date": null
   },
+  "q_friend_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_friend_noise.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_heart_asleep.dialog": {
    "reviewed": false,
    "by": null,
@@ -1753,12 +2583,72 @@
    "by": null,
    "date": null
   },
+  "q_teen_first_step.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_looks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_quiet_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teen_who_decides.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_who_to_tell.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
   },
   "q_whose_fault.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_explain_child.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_parents.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_talk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_what_adhd.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_what_autism.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_why_sleep.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1794,6 +2684,16 @@
    "date": null
   },
   "step_why_drawing_maths.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_friend_noise.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -1854,6 +2754,36 @@
    "date": null
   },
   "step_why_sit_still.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_first_step.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_looks.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_quiet_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_say_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_sleep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teen_who_decides.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2013,6 +2943,31 @@
    "by": null,
    "date": null
   },
+  "talk_friends_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_friends_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_helps_1.dialog": {
    "reviewed": false,
    "by": null,
@@ -2054,6 +3009,76 @@
    "date": null
   },
   "talk_start.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_5.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_brain_6.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_diagnoses_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teen_help_4.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2118,6 +3143,16 @@
    "by": null,
    "date": null
   },
+  "topic_friends.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_friends.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "topic_helps.dialog": {
    "reviewed": false,
    "by": null,
@@ -2138,7 +3173,52 @@
    "by": null,
    "date": null
   },
+  "topic_teen_brain.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_brain.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_diagnoses.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_diagnoses.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_help.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teen_help.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "values_teen_diagnoses_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "values_teen_help_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "which_different.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "which_teen.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
