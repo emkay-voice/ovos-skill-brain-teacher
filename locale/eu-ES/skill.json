@@ -8,6 +8,11 @@
  "name": "Garunaren irakaslea",
  "description": "Ni eta nire garuna: garunak zer egiten duen, loa, atsedenaldiak, emozioak eta garun guztiak desberdinak direla. Autismoa eta AGHN haurren neurrira, gazteentzat, lagun eta anai-arrebentzat, eta zati laburrak gurasoentzat eta helduentzat. Danimarkako iturri ofizialetan oinarritua. Diagnostikorik ez, probarik ez. Automatikoki itzulia eta profesionalek oraindik berrikusi gabea.",
  "examples": [
+  "Irakatsi iezadazu nire garuna.",
+  "AGHN irakatsiko al didazu?",
+  "Azaldu iezadazu autismoa berriro.",
+  "Eskola ordua da!",
+  "Zer ikasiko dugu gaur?",
   "Hitz egin nire garunari buruz",
   "Hitz egin loari buruz",
   "Hitz egin dezagun emozioei buruz",
