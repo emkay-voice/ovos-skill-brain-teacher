@@ -1,0 +1,12 @@
+{"utterance": "soc un adult amb tdah", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "soc un adult amb autisme", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "parla'm del tdah en adults", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "tinc tdah", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "tinc autisme", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "soc autista", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "quin medicament prendre per al tdah", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "quin medicament prendre per al l'autisme", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "el meu fill ha de prendre medicaments", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "parla'm de l'autisme i el tdah com a pare", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "soc pare d'un infant amb tdah", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "soc pare d'un infant amb autisme", "lang": "ca-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

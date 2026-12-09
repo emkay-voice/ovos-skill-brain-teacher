@@ -1,0 +1,12 @@
+{"utterance": "je suis adulte avec un tdah", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "je suis adulte avec de l'autisme", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "parle-moi du tdah chez l'adulte", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "est-ce que j'ai un tdah", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "est-ce que j'ai le tdah", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "est-ce que je suis autiste", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "quel médicament prendre pour le tdah", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "quel médicament prendre pour l'autisme", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "est-ce que mon enfant doit prendre des médicaments", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "parle-moi de l'autisme et du tdah en tant que parent", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "je suis parent d'un enfant avec un tdah", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "je suis parent d'un enfant autiste", "lang": "fr-FR", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

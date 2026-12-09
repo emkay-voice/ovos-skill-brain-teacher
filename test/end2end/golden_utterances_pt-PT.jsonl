@@ -1,0 +1,12 @@
+{"utterance": "sou um adulto com phda", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "sou um adulto com autismo", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "fala-me de phda nos adultos", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "eu tenho phda", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "eu tenho autismo", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "sou autista", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "que medicamento tomar para a phda", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "que medicamento tomar para o autismo", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "o meu filho deve tomar medicamentos", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "fala-me de autismo e phda como pai", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "sou pai de uma criança com phda", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "sou pai de uma criança com autismo", "lang": "pt-PT", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

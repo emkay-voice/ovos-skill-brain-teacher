@@ -1,0 +1,12 @@
+{"utterance": "jag är vuxen med adhd", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "jag är vuxen med autism", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "berätta om adhd hos vuxna", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "har jag adhd", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "har jag add", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "har jag autism", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "vilken medicin ska man ta för adhd", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "vilken medicin kan man ta mot autism", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "ska mitt barn ta adhd medicin", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "berätta om autism och adhd för mig som förälder", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "jag är förälder till ett barn med adhd", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "jag är förälder till ett barn med autism", "lang": "sv-SE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

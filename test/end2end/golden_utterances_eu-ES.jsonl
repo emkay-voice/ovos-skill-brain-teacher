@@ -1,0 +1,12 @@
+{"utterance": "aghn duen heldu bat naiz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "autismoa duen heldu bat naiz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "hitz egin helduen aghnri buruz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "aghn dut", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "autismoa dut", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "autista naiz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "zein botika hartu aghnrako", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "zein botika hartu autismorako", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "nire semeak botikak hartu behar ditu", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "hitz egin autismoari eta aghnri buruz guraso gisa", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "aghn duen haur baten gurasoa naiz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "autismoa duen haur baten gurasoa naiz", "lang": "eu-ES", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

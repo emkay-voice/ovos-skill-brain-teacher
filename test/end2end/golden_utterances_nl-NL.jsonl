@@ -1,0 +1,12 @@
+{"utterance": "ik ben volwassen met adhd", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "ik ben volwassen met autisme", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "vertel me over adhd bij volwassenen", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "heb ik adhd", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "heb ik add", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "heb ik autisme", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "welke medicijnen moet je nemen voor adhd", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "welke medicijnen kan je nemen tegen autisme", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "moet mijn kind adhd medicijnen nemen", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "vertel me als ouder over autisme en adhd", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "ik ben ouder van een kind met adhd", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "ik ben ouder van een kind met autisme", "lang": "nl-NL", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}

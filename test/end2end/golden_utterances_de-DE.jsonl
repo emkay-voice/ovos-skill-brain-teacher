@@ -1,0 +1,12 @@
+{"utterance": "ich bin erwachsen mit adhs", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "ich bin erwachsen mit autismus", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "erzähl mir von adhs bei erwachsenen", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "adults.intent", "machine_generated": true}
+{"utterance": "habe ich adhs", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "habe ich ads", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "habe ich autismus", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "diagnosis.intent", "machine_generated": true}
+{"utterance": "welche medikamente soll man bei adhs nehmen", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "welche medikamente kann man gegen autismus nehmen", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "soll mein kind adhs medikamente nehmen", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "medicine.intent", "machine_generated": true}
+{"utterance": "erzähl mir als elternteil von autismus und adhs", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "ich bin mutter eines kindes mit adhs", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
+{"utterance": "ich bin mutter eines kindes mit autismus", "lang": "de-DE", "skill_id": "ovos-skill-brain-teacher.emkay-voice", "intent_label": "parents.intent", "machine_generated": true}
