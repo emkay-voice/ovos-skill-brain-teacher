@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-brain-teacher"
-version = "0.1.0a4"
+version = "0.1.0a5"
 description = "Alpha, not yet reviewed by professionals. Me and my brain, by voice: what the brain does, sleep, breaks, feelings, all brains are different – and autism and ADHD at a child's level, with a short part for parents. Built on official Danish sources, no diagnoses, no tests. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
