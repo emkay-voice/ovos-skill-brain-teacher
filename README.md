@@ -1,10 +1,10 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Brain teacher
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-brain-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Brain teacher
 
 > **Alpha, not reviewed** – none of the texts have been read through by
 > professionals or patient organisations yet, and twelve of the fourteen
 > languages are machine translated. It is out as an alpha, marked as not
 > reviewed here, in the control panel and in the Emkay store: try it together
-> with the child, and read [the guide](docs/guide/README.md) first. See
+> with the child, and read [the guide](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/README.md) first. See
 > [Review](#review).
 
 *Me and my brain*, by voice. For every child (about 6–12 years): what the
@@ -83,7 +83,7 @@ the shared library behind Emkay's teachers, as a partner to the body teacher.
 ## Sources
 
 Every text that says something about health names its source in
-[sources.json](sources.json), with the day it was last checked: the Danish
+[sources.json](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/sources.json), with the day it was last checked: the Danish
 Health Authority's (Sundhedsstyrelsen) national clinical guidelines and
 recommendations, sundhed.dk's Patienthåndbogen, the newest Danish clinical
 guideline on ADHD in children (DMPG ADHD, November 2026), and ABC for mental
@@ -96,7 +96,7 @@ come with each language's review.
 
 ## Review
 
-Every text is in [review.json](review.json), marked as not reviewed, and the
+Every text is in [review.json](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/review.json), marked as not reviewed, and the
 screen says so on every talk. A text counts as reviewed when it has a reviewer
 and a date. Until every text in every language is reviewed, only alphas go
 out (v0.1.0a1, …) – the workflow's `reviewed` job refuses anything else – and
@@ -110,7 +110,7 @@ a whole talk as it is said, with each sentence's source, and
 
 ## A guide for parents, pedagogues and reviewers
 
-[docs/guide](docs/guide/README.md), in Danish and English, also as PDFs: what the teacher is and isn't, how a talk goes and calm mode, the limits, safety and privacy, every talk with each sentence and its source, the parts for grown-ups, the sources, and a review sheet with one line per text. It is what goes to the professionals and patient organisations who review the texts. Most of it is made from the teacher itself by `tools/make_guide.py` (`--pdf` needs `pip install markdown weasyprint`).
+[docs/guide](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/README.md), in Danish and English, also as PDFs: what the teacher is and isn't, how a talk goes and calm mode, the limits, safety and privacy, every talk with each sentence and its source, the parts for grown-ups, the sources, and a review sheet with one line per text. It is what goes to the professionals and patient organisations who review the texts. Most of it is made from the teacher itself by `tools/make_guide.py` (`--pdf` needs `pip install markdown weasyprint`).
 
 ## Calm mode
 
