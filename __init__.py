@@ -38,6 +38,7 @@ from os.path import dirname, join
 
 from ovos_teacher_core import report
 from ovos_bus_client.message import Message
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.engine import CHOICE
 from ovos_teacher_core.grades import GRADE_IDS
 from ovos_teacher_core.skill import TeacherSkill, default_parse
@@ -221,8 +222,9 @@ class BrainTeacherSkill(TeacherSkill):
     # ---- everyday questions in OVOS' common query --------------------------------
     def answer_question(self, utterance: str):
         """ "What is ADHD?", "why do we sleep?", "how do I explain to my child
-        that it has ADHD?": a short answer with its source, and an offer to
-        tell more. "Do I have ADHD?" is never answered (diagnosis.intent)."""
+        that it has ADHD?": a short answer with its source under it, and an
+        offer to tell more (teacher-core's Answer – no learner needed). "Do I
+        have ADHD?" is never answered (diagnosis.intent)."""
         best, found = 0, None
         for voc, entry in QUESTIONS.items():
             n = self._said(utterance, voc, self.lang)
@@ -231,15 +233,29 @@ class BrainTeacherSkill(TeacherSkill):
         if not found:
             return None
         key, offer, then = found
-        return {"answer": self._teacher().renderer.line(key), "conf": 0.9, "offer": offer, "then": then}
-
-    def after_answer(self, data: dict):
-        then = data.get("then")
+        r = self._teacher().renderer
+        title = r.line("topic_" + then) if r.has("topic_" + then) else r.line("subject")
+        a = Answer(title, conf=0.9).add(r.pair(key))
+        names = []
+        for sid in self.sources.of(key):
+            name = self.sources.name(sid, r.lang)
+            if name not in names:
+                names.append(name)
+        if names:
+            a.add(r.pair("sources_said", {"sources": r.join(names)}))
         if then == "parents":
-            self.handle_parents(Message("brain.parents"))
-        elif then:
-            self._talk(Message("brain.talk", {"topic": self._teacher().renderer.line("topic_" + then),
-                                              "utterance": ""}))
+            a.offer, a.then = offer, "parents"
+        else:
+            a.offer, a.then, a.offer_data = offer, "talk", {"topic": r.line("topic_" + then)}
+        return a
+
+    def then_parents(self, data: dict):
+        self.handle_parents(Message("brain.parents"))
+
+    def then_talk(self, data: dict):
+        """Yes to "shall we talk about it?" – a learner is asked for only now."""
+        topic = (data.get("offer_data") or {}).get("topic") or ""
+        self._talk(Message("brain.talk", {"topic": topic, "utterance": ""}))
 
     def handle_diagnosis(self, message):
         """"Do I have ADHD?", "does my child have autism?": never an answer,

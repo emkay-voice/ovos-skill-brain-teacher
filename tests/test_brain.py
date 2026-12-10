@@ -348,7 +348,8 @@ def test_the_adults_part(skill, monkeypatch, tmp_path):
 def test_everyday_questions(skill, monkeypatch, lang_, said, key):
     lang(monkeypatch, lang_)
     qa = skill.answer_question(said)
-    assert qa and qa["answer"] == skill._teacher().renderer.line(key) and qa["conf"] >= 0.9
+    assert qa and qa.lines[0][0] == skill._teacher().renderer.line(key) and qa.conf >= 0.9
+    assert len(qa.lines) == 2 and qa.lines[1][1]            # where it comes from, under it
     assert skill.answer_question("hvad er klokken") is None
 
 
@@ -357,3 +358,17 @@ def test_every_language_has_its_source_names():
     for sid in src.sources:
         for lang_ in LANGS:
             assert src.name(sid, lang_), (sid, lang_)
+
+
+def test_yes_after_an_answer_starts_the_talk(skill, monkeypatch):
+    """teacher-core's Answer: "shall we talk about it?" – then_talk, the same from common query and an intent."""
+    monkeypatch.setattr(BrainTeacherSkill, "lang", property(lambda self: "da-DK"))
+    talked, parents = [], []
+    skill._talk = lambda message: talked.append(message.data["topic"])
+    skill.handle_parents = lambda message: parents.append(True)
+    skill.show_board = lambda b: None
+    skill.ask_yesno = lambda *a, **k: "yes"
+    skill.say_answer(skill.answer_question("hvad er adhd"))
+    assert talked == [skill._teacher().renderer.line("topic_adhd")]
+    skill.say_answer(skill.answer_question("hvordan forklarer jeg mit barn at det har adhd"))
+    assert parents == [True]
