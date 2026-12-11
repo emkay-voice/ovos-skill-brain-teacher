@@ -372,3 +372,15 @@ def test_yes_after_an_answer_starts_the_talk(skill, monkeypatch):
     assert talked == [skill._teacher().renderer.line("topic_adhd")]
     skill.say_answer(skill.answer_question("hvordan forklarer jeg mit barn at det har adhd"))
     assert parents == [True]
+
+
+def test_answers_are_calm_for_a_calm_learner(skill, monkeypatch):
+    """teacher-core 0.1.0a48 (emkay-voice/ovos-teacher-core#64): an answer is built calm –
+    calm_<key> where there is one, always the same words – for whoever is learning now."""
+    monkeypatch.setattr(BrainTeacherSkill, "lang", property(lambda self: "da-DK"))
+    assert skill._teacher().renderer.calm is False
+    ida = skill.progress.add("ida", "g2")
+    skill.progress.set_calm(ida, True)
+    skill.progress.save()
+    assert skill._teacher().renderer.calm is True
+    assert skill.answer_question("hvad er adhd").said == skill.answer_question("hvad er adhd").said
